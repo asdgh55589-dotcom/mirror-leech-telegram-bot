@@ -1,16 +1,16 @@
-mltbenv/*
-config.py
-token.pickle
-rclone.conf
-.netrc
-log.txt
-cfg.zip
-accounts/*
-thumbnails/*
-rclone/*
-tokens/*
-sabnzbd/*
-list_drives.txt
-cookies.txt
-downloads/*
-*.session
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+```
